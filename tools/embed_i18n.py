@@ -4,10 +4,11 @@
 i18n/strings.json  {"1": "English text", ...}       the master list (do not reorder)
 i18n/<code>.json   ["translation of 1", "translation of 2", ...]   same order, same length
 
-Each translation must keep the same HTML tags, {placeholders} and numbers as the English,
-which also catches lines that slipped out of order. Run:  python3 tools/embed_i18n.py
+Each translation must keep the same HTML tags and {placeholders} as the English, and every number
+in the English (extra counters like Japanese 2 本 are fine), which also catches lines out of order. Run:  python3 tools/embed_i18n.py
 """
 import json, re, sys, pathlib
+from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGE = ROOT / "docs" / "index.html"
@@ -27,7 +28,7 @@ for f in sorted((ROOT / "i18n").glob("*.json")):
         sys.exit(f"{f.name}: {len(tr)} lines, expected {len(keys)}")
     for i, (a, b) in enumerate(zip(keys, tr), 1):
         for name, fn in (("tags", tags), ("placeholders", holes), ("numbers", nums)):
-            if fn(a) != fn(b):
+            if (Counter(fn(a)) - Counter(fn(b))) if name == "numbers" else fn(a) != fn(b):
                 problems += 1
                 print(f"{f.name} #{i} {name} differ:\n  en: {a}\n  {f.stem}: {b}")
     out[f.stem] = {norm(a): b for a, b in zip(keys, tr) if b and b != a}

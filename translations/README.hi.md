@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh.md">中文</a> · <b>हिन्दी</b> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <b>हिन्दी</b> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **स्पर्श महसूस करता है:** सहलाना, हिलाना, टक्कर, पलटना और गिरना।
 - **अपना ध्यान रखता है:** रुकावटों और मेज़ के किनारों पर रुकता है, फ़्री-फ़ॉल पहचानता है और बैटरी कम होने पर सो जाता है।
 - **सीखता है:** रोबोट पर ही Q-learning; हर अनुभव SD कार्ड में सहेजता है और सोते समय दोहराता है ("सपने")।
-- **Nibbo Studio** (`docs/` में): चरण-दर-चरण वायरिंग, उसी दिमाग वाला 3D सिम्युलेटर, एक क्लिक में USB फ़्लैशिंग, स्व-परीक्षण और लाइव दृश्य, 9 भाषाओं में।
+- **Nibbo Studio** (`docs/` में): चरण-दर-चरण वायरिंग, उसी दिमाग वाला 3D सिम्युलेटर, एक क्लिक में USB फ़्लैशिंग, स्व-परीक्षण और लाइव दृश्य, 14 भाषाओं में।
 
 ## इसे बनाएँ
 

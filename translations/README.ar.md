@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh.md">中文</a> · <a href="README.hi.md">हिन्दी</a> · <b>العربية</b> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <b>العربية</b> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **يشعر باللمس:** المداعبة والهز والاصطدام والانقلاب والسقوط.
 - **يحمي نفسه:** يتوقف قبل العوائق وعند حواف الطاولة، ويلاحظ السقوط الحر، وينام عندما تضعف البطارية.
 - **يتعلم:** خوارزمية Q-learning على الروبوت نفسه؛ يحفظ كل تجربة على بطاقة SD ويعيدها أثناء النوم ("يحلم").
-- **Nibbo Studio** (في `docs/`): توصيل خطوة بخطوة، ومحاكٍ ثلاثي الأبعاد بنفس الدماغ، وبرمجة USB بنقرة، وفحص ذاتي، وعرض مباشر، بـ 9 لغات.
+- **Nibbo Studio** (في `docs/`): توصيل خطوة بخطوة، ومحاكٍ ثلاثي الأبعاد بنفس الدماغ، وبرمجة USB بنقرة، وفحص ذاتي، وعرض مباشر، بـ 14 لغة.
 
 ## اصنعه
 

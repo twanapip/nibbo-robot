@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh.md">中文</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <b>اردو</b></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <b>اردو</b></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **لمس محسوس کرتا ہے:** سہلانا، ہلانا، ٹکر، الٹنا اور گرنا۔
 - **اپنا خیال رکھتا ہے:** رکاوٹوں اور میز کے کناروں پر رکتا ہے، آزاد گراوٹ پہچانتا ہے اور بیٹری کم ہونے پر سو جاتا ہے۔
 - **سیکھتا ہے:** روبوٹ پر ہی Q-learning؛ ہر تجربہ SD کارڈ میں محفوظ کرتا ہے اور سوتے ہوئے دہراتا ہے ("خواب")۔
-- **Nibbo Studio** (`docs/` میں): مرحلہ وار وائرنگ، اسی دماغ والا 3D سمیولیٹر، ایک کلک میں USB فلیشنگ، خود ٹیسٹ اور لائیو منظر، 9 زبانوں میں۔
+- **Nibbo Studio** (`docs/` میں): مرحلہ وار وائرنگ، اسی دماغ والا 3D سمیولیٹر، ایک کلک میں USB فلیشنگ، خود ٹیسٹ اور لائیو منظر، 14 زبانوں میں۔
 
 ## اسے بنائیں
 
