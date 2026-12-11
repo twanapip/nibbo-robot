@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **Sente o toque:** carinho, sacudidas, batidas, tombos e quedas.
 - **Se protege:** para diante de obstáculos e nas bordas da mesa, percebe queda livre e dorme quando a bateria está fraca.
 - **Aprende:** Q-learning no próprio robô; guarda cada experiência no cartão SD e revisa enquanto dorme ("sonha").
-- **Nibbo Studio** (em `docs/`): fiação passo a passo, simulador 3D com o mesmo cérebro, gravação USB com um clique, autoteste e visão ao vivo, em 14 idiomas.
+- **Nibbo Studio** (em `docs/`): fiação passo a passo, simulador 3D com o mesmo cérebro, gravação USB com um clique, autoteste e visão ao vivo, em 17 idiomas.
 
 ## Monte o seu
 

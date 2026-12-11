@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **触られるのを感じる：**なでる、揺らす、ぶつかる、倒れる、落ちる。
 - **自分を守る：**障害物やテーブルの端で止まり、自由落下に気づき、バッテリーが減ると眠ります。
 - **学ぶ：**ロボット上で直接 Q 学習。経験はすべて SD カードに保存し、眠っている間に思い返します（「夢」）。
-- **Nibbo Studio**（`docs/` 内）：手順つき配線、同じ頭脳の 3D シミュレーター、ワンクリック USB 書き込み、自己診断、ライブ表示。14 言語対応。
+- **Nibbo Studio**（`docs/` 内）：手順つき配線、同じ頭脳の 3D シミュレーター、ワンクリック USB 書き込み、自己診断、ライブ表示。17 言語対応。
 
 ## 作ってみよう
 

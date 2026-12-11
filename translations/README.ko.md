@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **촉감을 느낍니다:** 쓰다듬기, 흔들기, 부딪힘, 넘어짐, 떨어짐.
 - **스스로를 지킵니다:** 장애물과 테이블 가장자리에서 멈추고, 자유 낙하를 알아채고, 배터리가 부족하면 잠듭니다.
 - **배웁니다:** 로봇 안에서 직접 Q-러닝을 하고, 모든 경험을 SD 카드에 저장해 자는 동안 다시 떠올립니다("꿈").
-- **Nibbo Studio**(`docs/` 안): 단계별 배선, 같은 두뇌의 3D 시뮬레이터, 클릭 한 번 USB 굽기, 자가 진단, 라이브 화면을 14개 언어로.
+- **Nibbo Studio**(`docs/` 안): 단계별 배선, 같은 두뇌의 3D 시뮬레이터, 클릭 한 번 USB 굽기, 자가 진단, 라이브 화면을 17개 언어로.
 
 ## 만들어 보기
 

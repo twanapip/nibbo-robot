@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <b>Türkçe</b> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <b>Türkçe</b> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **Dokunmayı hisseder:** okşanma, sallanma, çarpma, devrilme ve düşme.
 - **Kendini korur:** engellerin önünde ve masa kenarlarında durur, serbest düşüşü fark eder, pil azalınca uyur.
 - **Öğrenir:** doğrudan robotta Q-öğrenme; her deneyimi SD karta kaydeder ve uyurken tekrar oynatır ("rüya").
-- **Nibbo Studio** (`docs/` içinde): adım adım kablolama, aynı beyinle 3D simülatör, tek tıkla USB yükleme, öz test ve canlı görünüm, 14 dilde.
+- **Nibbo Studio** (`docs/` içinde): adım adım kablolama, aynı beyinle 3D simülatör, tek tıkla USB yükleme, öz test ve canlı görünüm, 17 dilde.
 
 ## Yapın
 

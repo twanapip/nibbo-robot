@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <b>中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <b>中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **有触觉：**能感觉到抚摸、摇晃、碰撞、翻倒和跌落。
 - **会保护自己：**在障碍物和桌边前停下，察觉自由落体，电量低时去睡觉。
 - **会学习：**在机器人上直接运行 Q-learning；每段经历都存进 SD 卡，睡觉时再回放（“做梦”）。
-- **Nibbo Studio**（在 `docs/` 里）：分步接线、运行同一个大脑的 3D 模拟器、一键 USB 烧录、自检和实时视图，支持 14 种语言。
+- **Nibbo Studio**（在 `docs/` 里）：分步接线、运行同一个大脑的 3D 模拟器、一键 USB 烧录、自检和实时视图，支持 17 种语言。
 
 ## 动手做一台
 

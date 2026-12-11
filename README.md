@@ -1,4 +1,4 @@
-<p align="center"><b>English</b> · <a href="translations/README.es.md">Español</a> · <a href="translations/README.pt.md">Português</a> · <a href="translations/README.fr.md">Français</a> · <a href="translations/README.de.md">Deutsch</a> · <a href="translations/README.ru.md">Русский</a> · <a href="translations/README.tr.md">Türkçe</a> · <a href="translations/README.zh.md">中文</a> · <a href="translations/README.ja.md">日本語</a> · <a href="translations/README.ko.md">한국어</a> · <a href="translations/README.id.md">Bahasa Indonesia</a> · <a href="translations/README.hi.md">हिन्दी</a> · <a href="translations/README.ar.md">العربية</a> · <a href="translations/README.ur.md">اردو</a></p>
+<p align="center"><b>English</b> · <a href="translations/README.es.md">Español</a> · <a href="translations/README.pt.md">Português</a> · <a href="translations/README.fr.md">Français</a> · <a href="translations/README.de.md">Deutsch</a> · <a href="translations/README.it.md">Italiano</a> · <a href="translations/README.ru.md">Русский</a> · <a href="translations/README.tr.md">Türkçe</a> · <a href="translations/README.zh.md">中文</a> · <a href="translations/README.ja.md">日本語</a> · <a href="translations/README.ko.md">한국어</a> · <a href="translations/README.vi.md">Tiếng Việt</a> · <a href="translations/README.id.md">Bahasa Indonesia</a> · <a href="translations/README.hi.md">हिन्दी</a> · <a href="translations/README.bn.md">বাংলা</a> · <a href="translations/README.ar.md">العربية</a> · <a href="translations/README.ur.md">اردو</a></p>
 
 <p align="center"><img src="media/logo.svg" alt="Nibbo logo" width="520"></p>
 
@@ -35,7 +35,7 @@ Everything runs on the robot. The web app **Nibbo Studio** (one HTML file, in `d
 - **Flash:** one-click USB flashing from Chrome/Edge (both firmwares are built in)
 - **Test:** the robot checks every part and tells you which wire is wrong
 - **Live:** watch its eyes, mood, arm, battery and learning while it plays
-- **14 languages:** English, Español, Português, Français, Deutsch, Русский, Türkçe, 中文, 日本語, 한국어, Bahasa Indonesia, हिन्दी, العربية, اردو (pick from the menu, it remembers; links like `?lang=ja` open a language directly)
+- **17 languages:** English, Español, Português, Français, Deutsch, Italiano, Русский, Türkçe, 中文, 日本語, 한국어, Tiếng Việt, Bahasa Indonesia, हिन्दी, বাংলা, العربية, اردو (pick from the menu, it remembers; links like `?lang=ja` open a language directly)
 
 ## Build it
 

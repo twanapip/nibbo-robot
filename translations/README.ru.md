@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Русский</b> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>Русский</b> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **Чувствует касания:** поглаживание, тряску, удары, опрокидывание и падение.
 - **Бережёт себя:** останавливается перед препятствиями и у края стола, замечает свободное падение и засыпает при низком заряде.
 - **Учится:** Q-learning прямо на роботе; каждый опыт сохраняется на SD-карту и прокручивается во сне («сны»).
-- **Nibbo Studio** (в `docs/`): пошаговое подключение, 3D-симулятор с тем же мозгом, прошивка по USB в один клик, самопроверка и онлайн-просмотр, на 14 языках.
+- **Nibbo Studio** (в `docs/`): пошаговое подключение, 3D-симулятор с тем же мозгом, прошивка по USB в один клик, самопроверка и онлайн-просмотр, на 17 языках.
 
 ## Соберите его
 

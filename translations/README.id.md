@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>Bahasa Indonesia</b> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a> · <b>Bahasa Indonesia</b> · <a href="README.hi.md">हिन्दी</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.ar.md">العربية</a> · <a href="README.ur.md">اردو</a></p>
 
 <p align="center"><img src="../media/logo.svg" alt="Nibbo" width="520"></p>
 
@@ -19,7 +19,7 @@
 - **Merasakan sentuhan:** elusan, guncangan, benturan, terguling, dan jatuh.
 - **Menjaga diri:** berhenti sebelum rintangan dan di tepi meja, menyadari jatuh bebas, dan tidur saat baterai lemah.
 - **Belajar:** Q-learning langsung di robot; setiap pengalaman disimpan di kartu SD dan diulang saat tidur ("bermimpi").
-- **Nibbo Studio** (di `docs/`): perkabelan langkah demi langkah, simulator 3D dengan otak yang sama, flashing USB sekali klik, tes mandiri, dan tampilan langsung, dalam 14 bahasa.
+- **Nibbo Studio** (di `docs/`): perkabelan langkah demi langkah, simulator 3D dengan otak yang sama, flashing USB sekali klik, tes mandiri, dan tampilan langsung, dalam 17 bahasa.
 
 ## Rakit
 
