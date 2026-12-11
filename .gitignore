@@ -1,0 +1,15 @@
+# PlatformIO / build output
+.pio/
+.vscode/
+build/
+*.elf
+*.map
+
+# Big downloads that don't belong in the repo
+*.deb
+*.zip
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
