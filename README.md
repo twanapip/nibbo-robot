@@ -3,7 +3,7 @@
 <p align="center"><b>A tiny desk robot with feelings, for about $50. It sees you, hears you, plays peek-a-boo,<br>learns what makes it happy and dreams about it at night. No Wi-Fi, no cloud, no app.</b></p>
 
 <p align="center">
-  <a href="https://YOUR-USERNAME.github.io/nibbo-robot/"><b>▶ Try the 3D simulator in your browser</b></a> ·
+  <a href="https://twanapip.github.io/nibbo-robot/"><b>▶ Try the 3D simulator in your browser</b></a> ·
   <a href="#build-it">Build it</a> ·
   <a href="#flash-it">Flash it</a> ·
   <a href="#how-it-works">How it works</a>
