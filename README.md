@@ -1,3 +1,5 @@
+<p align="center"><b>English</b> · <a href="translations/README.es.md">Español</a> · <a href="translations/README.pt.md">Português</a> · <a href="translations/README.fr.md">Français</a> · <a href="translations/README.ru.md">Русский</a> · <a href="translations/README.zh.md">中文</a> · <a href="translations/README.hi.md">हिन्दी</a> · <a href="translations/README.ar.md">العربية</a> · <a href="translations/README.ur.md">اردو</a></p>
+
 <p align="center"><img src="media/logo.svg" alt="Nibbo logo" width="520"></p>
 
 <p align="center"><b>A tiny desk robot with feelings, for about $50. It sees you, hears you, plays peek-a-boo,<br>learns what makes it happy and dreams about it at night. No Wi-Fi, no cloud, no app.</b></p>
@@ -9,10 +11,7 @@
   <a href="#how-it-works">How it works</a>
 </p>
 
-<!-- When you have a demo, save it as media/demo.gif (20–40 s: peek-a-boo, petting, stopping at a table edge,
-     the faces) and remove these comment markers:
-<p align="center"><img src="media/demo.gif" alt="Nibbo playing peek-a-boo, being petted and stopping at a table edge" width="640"></p>
--->
+<p align="center"><img src="media/simulator.jpg" alt="Nibbo Studio's 3D simulator: the robot, boxes and a person in a room" width="640"></p>
 
 > **Status:** both firmwares compile and the full brain runs in the simulator. **First hardware builds are wanted.** If you build one, please open a *Build report* issue (there's a template) with what worked and what didn't.
 
@@ -36,6 +35,7 @@ Everything runs on the robot. The web app **Nibbo Studio** (one HTML file, in `d
 - **Flash:** one-click USB flashing from Chrome/Edge (both firmwares are built in)
 - **Test:** the robot checks every part and tells you which wire is wrong
 - **Live:** watch its eyes, mood, arm, battery and learning while it plays
+- **9 languages:** English, Español, Português, Français, Русский, 中文, हिन्दी, العربية, اردو (pick from the menu, it remembers)
 
 ## Build it
 
@@ -97,7 +97,7 @@ Serial commands (115200 baud): `t` self-test · `f` show all faces · `p` pause 
 
 ## Contributing
 
-Ideas that would help: hardware build reports, a 3D-printable body, new expressions and voices, rear cliff sensors, better person detection (e.g. ESP-WHO face detection). See [CONTRIBUTING.md](CONTRIBUTING.md).
+Ideas that would help: translations (new languages or fixes from native speakers, see `i18n/`), hardware build reports, a 3D-printable body, new expressions and voices, rear cliff sensors, better person detection (e.g. ESP-WHO face detection). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License and credits
 

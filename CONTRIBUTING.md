@@ -9,7 +9,11 @@ builds are happening now. The most useful things right now:
 3. **New expressions and voices.** Eye presets are in `PRESETS`/`EXPRS` (firmware) and `EYE_PRESETS`/`EXPRS`
    (`docs/index.html`). Voices are the `V_*` table (firmware) and `VOICE` (web).
 4. **Rear cliff sensors** so it can't back off a table.
-5. **Better person detection** (e.g. ESP-WHO face detection) to replace the skin-colour finder.
+5. **Translations.** The site's text is in `i18n/`: `strings.json` is the English master list, and each
+   `<code>.json` is the same list translated, in the same order. Fix a language or add one (also add it to `LANGS`
+   in `docs/index.html`), then run `python3 tools/embed_i18n.py`. It checks that tags, `{placeholders}` and numbers
+   match the English and embeds everything into the page. Translated READMEs are in `translations/`.
+6. **Better person detection** (e.g. ESP-WHO face detection) to replace the skin-colour finder.
 
 ## One rule: keep the robot and the simulator in sync
 
